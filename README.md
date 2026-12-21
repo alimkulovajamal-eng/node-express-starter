@@ -1,2 +1,10 @@
-# node-express-starter
-Node.js + Express REST API starter with TypeScript
+# Node.js Express Starter Template
+
+A modern Express.js starter with TypeScript.
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
